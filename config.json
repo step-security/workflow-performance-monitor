@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "ke-kawai/workflow-performance-monitor",
+    "synced_tag": "v1.1.3",
+    "synced_commit": "ff33fa0f7824317d6366df1007f56960ac34d19a",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "bundle"
+  }
+}
